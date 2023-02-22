@@ -1,4 +1,4 @@
-Welcome to the Manual wiki!
+Here's catalog, enjoy it.
 
 ## dotNet
 
